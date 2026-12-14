@@ -1,0 +1,45 @@
+.company-map {
+    width: 100%;
+    height: calc(100vh - 64px - 60px - 100px);
+    min-height: 450px;
+    border-radius: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.company-map__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    color: var(--color-text-muted);
+    gap: var(--space-md);
+}
+
+.company-map__empty-icon {
+    color: var(--color-border);
+}
+
+.company-map__empty h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.company-map__empty p {
+    font-size: var(--font-size-sm);
+}
+
+/* Remove default leaflet marker background */
+.custom-marker {
+    background: transparent !important;
+    border: none !important;
+}
+
+@media (max-width: 768px) {
+    .company-map {
+        min-height: 350px;
+        height: 60vh;
+    }
+}

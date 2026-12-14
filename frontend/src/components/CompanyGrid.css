@@ -1,0 +1,38 @@
+.company-grid {
+    padding: var(--space-2xl);
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: var(--space-xl);
+}
+
+.company-grid__empty {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-3xl) var(--space-lg);
+    color: var(--color-text-muted);
+    gap: var(--space-md);
+}
+
+.company-grid__empty-icon {
+    color: var(--color-border);
+}
+
+.company-grid__empty h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.company-grid__empty p {
+    font-size: var(--font-size-sm);
+}
+
+@media (max-width: 700px) {
+    .company-grid {
+        padding: var(--space-lg);
+        grid-template-columns: 1fr;
+    }
+}

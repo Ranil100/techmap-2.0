@@ -1,0 +1,131 @@
+.company-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.company-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px var(--color-shadow-lg);
+}
+
+.company-card__header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.company-card__logo {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: var(--font-size-md);
+    color: white;
+    flex-shrink: 0;
+}
+
+.company-card__info {
+    flex: 1;
+    min-width: 0;
+}
+
+.company-card__name {
+    font-size: var(--font-size-md);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.company-card__area {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 2px;
+}
+
+.company-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+}
+
+.company-card__tag {
+    padding: 2px 10px;
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.company-card__tag--category {
+    background: var(--color-accent-light);
+    color: var(--color-accent);
+}
+
+.company-card__tag--industry {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.company-card__desc {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    line-height: 1.55;
+    flex: 1;
+}
+
+.company-card__actions {
+    display: flex;
+    gap: var(--space-sm);
+    margin-top: auto;
+}
+
+.company-card__btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    padding: 8px 12px;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.company-card__btn--website {
+    background: var(--color-accent);
+    color: white;
+}
+
+.company-card__btn--website:hover {
+    background: var(--color-accent-hover);
+}
+
+.company-card__btn--careers {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+    border: 1px solid #bbf7d0;
+}
+
+.company-card__btn--careers:hover {
+    background: #dcfce7;
+}
+
+.company-card__btn--disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    pointer-events: none;
+}
