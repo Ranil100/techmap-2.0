@@ -7,7 +7,7 @@ import CompanyGrid from './components/CompanyGrid';
 import { MapPin } from 'lucide-react';
 import './App.css';
 
-const API_URL = 'http://127.0.0.1:8000/companies/';
+const API_URL = 'https://techmap-2-0.onrender.com/companies/';
 
 const DEFAULT_FILTERS = {
   search: '',
